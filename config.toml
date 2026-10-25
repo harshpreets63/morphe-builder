@@ -84,3 +84,15 @@ arch = "arm64-v8a"
 patches-source = "crimera/piko"
 cli-source = "MorpheApp/morphe-desktop"
 rv-brand = "Piko"
+
+
+#Facebook
+[Facebook]
+# uptodown-dlurl = "https://twitter.en.uptodown.com/android"
+direct-dlurl = "https://archive.org/download/com.facebook.katana_584.0.0.51.56-arm64-v8a/com.facebook.katana_584.0.0.51.56-arm64-v8a.apkm"
+arch = "arm64-v8a"
+patches-source = "SysAdminDoc/HushFacebook"
+cli-source = "MorpheApp/morphe-desktop"
+rv-brand = "Hush"
+
+
